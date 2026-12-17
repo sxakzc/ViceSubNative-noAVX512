@@ -47,8 +47,6 @@ cd native
 python -m tools.build
 ```
 
-Verification (this repo's artifact is byte-identical to a local rebuild):
-
 | Item | Official 0.3.2 | This build |
 | --- | --- | --- |
 | Size | 181,760 bytes | 190,464 bytes |
