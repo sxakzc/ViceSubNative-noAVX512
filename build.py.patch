@@ -1,0 +1,12 @@
+--- a/native/tools/build.py
++++ b/native/tools/build.py
+@@ -23,8 +23,9 @@ def compile_binary(sdk, files, output, *, shared=False, testing=False):
+                f'-DVSN_VERSION="{VERSION}"', "-I", str(sdk), "-I", "src"]
+     command += ["-O0", "-UNDEBUG"] if testing else ["-O2", "-s"]
+     if shared:
+         command += ["-shared"]
+     else:
+         command += ["-municode"]
++    command += ["-mcpu=x86_64_v3"]
+     command += [*map(str, files), "-lcabinet", "-lgdi32", "-luser32", "-o", str(output)]
+     subprocess.run(command, cwd=ROOT, check=True)
