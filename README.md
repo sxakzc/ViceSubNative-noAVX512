@@ -1,3 +1,5 @@
+**中文** | [English](README.en.md)
+
 # ViceSub Native 0.3.2 无 AVX-512 修复版（x86-64-v3）
 
 > 上游项目：[KeJunMao/ViceSub](https://github.com/KeJunMao/ViceSub) · 相关 issue：[KeJunMao/ViceSub#7](https://github.com/KeJunMao/ViceSub/issues/7)
