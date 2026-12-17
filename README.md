@@ -47,12 +47,6 @@ cd native
 python -m tools.build
 ```
 
-| 项目 | 官方 0.3.2 | 本修复版 |
-| --- | --- | --- |
-| 大小 | 181,760 字节 | 190,464 字节 |
-| SHA-256 | `3cf1e31c9f7cf6b742240b0fd41efe3e93097c2769fcff55be844a06c0be9502` | `f295aa3392987122cca8f3eca877d5cb137b58ee14c52688c03f87ff36265a3c` |
-| `.text` 里 AVX-512（`zmm`） | 有（汇编里大量 `zmm`） | 0 处（汇编里只剩 `ymm`，即 AVX2） |
-
 ## 安装
 
 1. 先正常装好 VISE 0.5.2 和官方 ViceSub Native 0.3.2（字幕 `catalog.vsc` 和 `settings.ini` 用官方安装器装，别用这个仓库的）。

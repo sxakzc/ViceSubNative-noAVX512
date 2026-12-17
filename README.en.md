@@ -47,12 +47,6 @@ cd native
 python -m tools.build
 ```
 
-| Item | Official 0.3.2 | This build |
-| --- | --- | --- |
-| Size | 181,760 bytes | 190,464 bytes |
-| SHA-256 | `3cf1e31c9f7cf6b742240b0fd41efe3e93097c2769fcff55be844a06c0be9502` | `f295aa3392987122cca8f3eca877d5cb137b58ee14c52688c03f87ff36265a3c` |
-| AVX-512 (`zmm`) in `.text` | present | none (only `ymm`, i.e. AVX2) |
-
 ## Install
 
 1. Install VISE 0.5.2 and the official ViceSub Native 0.3.2 as usual (use the official installer for `catalog.vsc` and `settings.ini`).
